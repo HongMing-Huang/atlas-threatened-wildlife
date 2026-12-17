@@ -2,6 +2,16 @@
   "name": "threatened-wildlife-monitor",
   "private": true,
   "packageManager": "pnpm@10.30.2",
+  "description": "Atlas · 公益非商业的全球受威胁物种监测平台",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "homepage": "https://atlasdemo.traesite.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HongMing-Huang/atlas-threatened-wildlife.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "pnpm --filter @atlas/web dev",
     "dev:api": "pnpm --filter @atlas/api dev",
