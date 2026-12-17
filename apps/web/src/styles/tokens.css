@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+
+  /* Atlas is a Material 3 surface system with a warm, editorial palette. */
+  --md-sys-color-primary: #1f5c4a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #c8ead9;
+  --md-sys-color-on-primary-container: #0b3b2e;
+  --md-sys-color-secondary: #6b5d3e;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #efe3c8;
+  --md-sys-color-on-secondary-container: #2a2417;
+  --md-sys-color-tertiary: #b4542f;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffdbcf;
+  --md-sys-color-on-tertiary-container: #3d1307;
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-surface: #faf8f3;
+  --md-sys-color-surface-dim: #e5e1d8;
+  --md-sys-color-surface-bright: #fffdf8;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f6f3ec;
+  --md-sys-color-surface-container: #f1eee6;
+  --md-sys-color-surface-container-high: #ebe7dd;
+  --md-sys-color-surface-container-highest: #e5e1d8;
+
+  --md-sys-color-on-surface: #1d1c17;
+  --md-sys-color-on-surface-variant: #5c5a50;
+  --md-sys-color-outline: #c9c4b8;
+  --md-sys-color-outline-variant: #e2ddd2;
+  --md-sys-color-inverse-surface: #14251f;
+  --md-sys-color-inverse-on-surface: #f4f1e8;
+  --md-sys-color-inverse-primary: #9ed4ba;
+  --md-sys-color-scrim: rgba(15, 28, 23, 0.52);
+
+  --md-sys-color-success: #2e6b4f;
+  --md-sys-color-success-container: #d7f0e1;
+  --md-sys-color-warning: #8a5a00;
+  --md-sys-color-warning-container: #ffdf9e;
+  --md-sys-color-caution: #725d00;
+  --md-sys-color-caution-container: #f6e6a8;
+  --md-sys-color-danger: #9e2a2b;
+  --md-sys-color-danger-container: #ffdad6;
+  --md-sys-color-info: #2f5d7c;
+  --md-sys-color-info-container: #d6e8f5;
+
+  --md-sys-shape-xs: 8px;
+  --md-sys-shape-sm: 12px;
+  --md-sys-shape-md: 16px;
+  --md-sys-shape-lg: 24px;
+  --md-sys-shape-xl: 32px;
+  --md-sys-shape-full: 999px;
+
+  --md-sys-elevation-1: 0 1px 2px rgba(24, 36, 30, 0.08), 0 1px 3px 1px rgba(24, 36, 30, 0.06);
+  --md-sys-elevation-2: 0 2px 6px rgba(24, 36, 30, 0.1), 0 1px 2px rgba(24, 36, 30, 0.08);
+  --md-sys-elevation-3: 0 8px 24px rgba(24, 36, 30, 0.14), 0 2px 6px rgba(24, 36, 30, 0.08);
+
+  --md-sys-typescale-display: "Instrument Serif", "Songti SC", "Noto Serif SC", "Iowan Old Style", Georgia, serif;
+  --md-sys-typescale-ui: "Geist", -apple-system, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --md-sys-typescale-mono: "Geist Mono", "SFMono-Regular", Consolas, monospace;
+
+  /* Atlas type scale — every page uses these four text sizes. */
+  --atlas-font-micro: 11px;
+  --atlas-font-caption: 12px;
+  --atlas-font-body: 14px;
+  --atlas-font-body-lg: 15px;
+
+  --page-max: 1180px;
+  --header-height: 72px;
+  --focus-ring: 0 0 0 3px rgba(31, 92, 74, 0.28);
+}

@@ -1,0 +1,21 @@
+{
+  "name": "threatened-wildlife-monitor",
+  "private": true,
+  "packageManager": "pnpm@10.30.2",
+  "scripts": {
+    "dev": "pnpm --filter @atlas/web dev",
+    "dev:api": "pnpm --filter @atlas/api dev",
+    "dev:all": "pnpm -r --parallel dev",
+    "build": "pnpm --filter @atlas/web build",
+    "preview": "pnpm --filter @atlas/web preview",
+    "test": "pnpm -r test",
+    "db:setup": "pnpm --filter @atlas/api db:setup",
+    "seed": "pnpm --filter @atlas/api seed",
+    "discover": "pnpm --filter @atlas/api discover",
+    "sync": "pnpm --filter @atlas/api sync",
+    "build:prod": "pnpm --filter @atlas/api build",
+    "start:prod": "pnpm --filter @atlas/api start:prod",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  }
+}

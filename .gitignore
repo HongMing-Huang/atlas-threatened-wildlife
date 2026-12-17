@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+dist-server/
+.vite/
+
+# generated snapshot, SEO pages and localized images
+apps/api/src/public/
+apps/api/src/snapshot.json
+image-cache/
+*.pack
+
+# local artifacts
+.screenshots/
+coverage/
+*.log
+.DS_Store

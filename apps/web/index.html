@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas — threatened species explorer</title>
+    <meta
+      name="description"
+      content="Explore threatened animal species on an interactive globe. Filter by IUCN Red List status, taxon and country, and trace every record back to GBIF, Wikidata and its original source."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#1f5c4a" />
+    <meta name="atlas:site-url" content="__SITE_URL__" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="__SITE_URL__/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Atlas" />
+    <meta property="og:title" content="Atlas — threatened species explorer" />
+    <meta
+      property="og:description"
+      content="Explore threatened animal species on an interactive globe. Filter by IUCN Red List status, taxon and country, and trace every record back to its source."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/images/kakapo.jpg" />
+    <meta property="og:image:alt" content="A kākāpō, a critically endangered parrot from New Zealand" />
+    <meta property="og:locale" content="en" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Atlas — threatened species explorer" />
+    <meta
+      name="twitter:description"
+      content="Explore threatened animal species on an interactive globe, with records traced back to GBIF, Wikidata and the original source."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/images/kakapo.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "__SITE_URL__/#website",
+            "url": "__SITE_URL__/",
+            "name": "Atlas",
+            "alternateName": "Atlas threatened species explorer",
+            "description": "An open, non-commercial explorer of threatened animal species, combining GBIF occurrence records with conservation status mirrored from Wikidata and the IUCN Red List.",
+            "inLanguage": "en",
+            "publisher": { "@id": "__SITE_URL__/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "__SITE_URL__/#organization",
+            "name": "Atlas",
+            "url": "__SITE_URL__/",
+            "description": "Atlas is a public-interest project that maps threatened animal species and documents where every record comes from."
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="boot-splash" role="status" aria-label="Loading Atlas">
+      <div class="boot-splash__mark">A</div>
+      <div class="boot-splash__name">Atlas</div>
+      <div class="boot-splash__tag">Threatened species monitor</div>
+      <div class="boot-splash__bar"><span></span></div>
+    </div>
+    <style>
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: radial-gradient(circle at 50% 38%, #123027, #060d0b 72%);
+        color: #eef6f1;
+        font-family: -apple-system, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+        transition: opacity 320ms ease, visibility 320ms ease;
+      }
+      #boot-splash.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .boot-splash__mark {
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        border-radius: 14px;
+        background: linear-gradient(145deg, #1d6b53, #0d3f31);
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .boot-splash__name {
+        font-size: 20px;
+        letter-spacing: 0.02em;
+      }
+      .boot-splash__tag {
+        font-size: 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        opacity: 0.55;
+      }
+      .boot-splash__bar {
+        width: 120px;
+        height: 2px;
+        margin-top: 8px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.12);
+        overflow: hidden;
+      }
+      .boot-splash__bar span {
+        display: block;
+        width: 40%;
+        height: 100%;
+        background: #8fe3bd;
+        animation: boot-slide 1.2s ease-in-out infinite;
+      }
+      @keyframes boot-slide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(350%); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-splash__bar span { animation: none; width: 100%; opacity: 0.4; }
+      }
+    </style>
+    <noscript><style>#boot-splash { display: none; }</style></noscript>
+    <div id="root"></div>
+    <noscript>
+      <div
+        style="
+          max-width: 720px;
+          margin: 0 auto;
+          padding: 32px 20px 64px;
+          font-family: system-ui, sans-serif;
+          line-height: 1.65;
+          color: #1d1c17;
+          background: #faf8f3;
+        "
+      >
+        <h1 style="font-size: 1.8rem; margin: 0 0 12px">Atlas — threatened species explorer</h1>
+        <p style="margin: 0 0 16px">
+          Atlas tracks threatened animal species using GBIF occurrence records and conservation
+          status mirrored from Wikidata (P141) or the IUCN Red List API when configured. The
+          interactive globe needs JavaScript, but every species also has a static, citable page.
+        </p>
+        <ul style="margin: 0 0 16px; padding-left: 20px">
+          <li><a href="/species/">Browse all tracked species</a></li>
+          <li><a href="/rankings">Rankings by country, species and taxon</a></li>
+          <li><a href="/changes">Conservation status changes between releases</a></li>
+          <li><a href="/method">Methodology and data checks</a></li>
+          <li><a href="/data">Open data and downloads</a></li>
+          <li><a href="/sources/">Data sources, licences and citation</a></li>
+        </ul>
+        <p style="margin: 0; color: #5c5a50; font-size: 0.95rem">
+          Atlas does not re-assess species. Always confirm a status against the linked source.
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "name": "@atlas/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "start:prod": "node dist/prod-server.js",
+    "build": "node scripts/build-prod.mjs",
+    "build:server": "tsc -p tsconfig.prod.json",
+    "db:setup": "tsx scripts/setup.ts",
+    "seed": "tsx scripts/seed.ts",
+    "discover": "tsx scripts/discover.ts",
+    "sync": "tsx scripts/sync.ts",
+    "refresh:status": "tsx scripts/refresh-status.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "snapshot": "tsx scripts/export-snapshot.ts",
+    "test": "vitest run",
+    "bundle": "node scripts/bundle-prod.mjs"
+  },
+  "dependencies": {
+    "@atlas/data": "workspace:*",
+    "@hono/node-server": "^1.19.0",
+    "hono": "^4.10.0",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/pg": "^8.15.0",
+    "esbuild": "0.28.2",
+    "tsx": "^4.20.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
